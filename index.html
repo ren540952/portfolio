@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フロントエンドエンジニア選考用ポートフォリオ - 中岡 蓮</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght=300;400;500;700;900&display=swap');
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #1e293b;
+        }
+        /* 編集可能エリアのホバー時のスタイル（編集モードONの時のみ有効にする） */
+        .editable-active [contenteditable="true"] {
+            outline: 2px dashed #3b82f6;
+            outline-offset: 4px;
+            border-radius: 4px;
+            cursor: text;
+        }
+        .editable-active [contenteditable="true"]:hover {
+            background-color: #eff6ff;
+        }
+        .editable-active [contenteditable="true"]:focus {
+            background-color: #eff6ff;
+            outline: 2px solid #2563eb;
+        }
+        /* 印刷時およびWordコピペ用の制御 */
+        @media print {
+            body {
+                background-color: #ffffff;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            [contenteditable="true"] {
+                outline: none !important;
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:0.125rem}.mb-6{margin-bottom:1.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.w-1\.5{width:0.375rem}.w-4{width:1rem}.w-8{width:2rem}.max-w-4xl{max-width:56rem}.flex-shrink-0{flex-shrink:0}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-x-6{column-gap:1.5rem}.gap-y-4{row-gap:1rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/60{border-color:rgb(226 232 240 / 0.6)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-orange-600{--tw-bg-opacity:1;background-color:rgb(234 88 12 / var(--tw-bg-opacity, 1))}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-8{padding-bottom:2rem}.pt-5{padding-top:1.25rem}.pt-6{padding-top:1.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-widest{letter-spacing:0.1em}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50\/50:hover{background-color:rgb(248 250 252 / 0.5)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-orange-700:hover{--tw-bg-opacity:1;background-color:rgb(194 65 12 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-12{padding:3rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-right{text-align:right}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:col-span-3{grid-column:span 3 / span 3}.md\:col-span-5{grid-column:span 5 / span 5}.md\:col-span-7{grid-column:span 7 / span 7}.md\:col-span-9{grid-column:span 9 / span 9}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:p-16{padding:4rem}}@media (min-width: 1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-slate-100 py-10 px-4 sm:px-6 lg:px-8">
+
+    <!-- 操作パネル（保存ボタンや編集ボタン：ダウンロードされたファイルからは自動的に削除されます） -->
+    
+
+    <!-- ポートフォリオ メイン -->
+    <article id="portfolioBody" class="max-w-4xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden border border-slate-200/60 p-8 sm:p-12 md:p-16 space-y-12">
+        
+        <!-- ヘッダー（名前・プロフィール） -->
+        <header class="border-b-2 border-slate-100 pb-8">
+            <div class="flex flex-col sm:flex-row justify-between items-start gap-6">
+                <div>
+                    <span class="text-xs font-extrabold tracking-widest text-blue-600 uppercase">FRONTEND ENGINEER PORTFOLIO</span>
+                    <h1 class="text-4xl font-black text-slate-800 tracking-tight mt-2">中岡 蓮</h1>
+                    <p class="text-lg text-slate-500 font-medium mt-1">フロントエンドエンジニア（バックエンド知見保持）</p>
+                </div>
+                <div class="text-left sm:text-right text-xs text-slate-400 space-y-1 font-mono">
+                    <p>最終更新日: <span>2026年05月26日現在</span></p>
+                    <p>学歴: <span>国立宇部工業高等専門学校 卒業</span></p>
+                    <p>経歴: <span>株式会社NTTデータフロンティア 出身</span></p>
+                </div>
+            </div>
+        </header>
+
+        <!-- キャリアサマリー -->
+        <section class="space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="h-6 w-1.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-xl font-bold text-slate-800 tracking-wide">キャリアサマリー</h2>
+            </div>
+            <div class="text-slate-600 leading-relaxed text-sm sm:text-base space-y-3">
+                <p>
+                    国立宇部工業高等専門学校を卒業後、株式会社NTTデータフロンティアに入社。主に個人向けインターネットバンキングサービスのシステム開発に従事。プロパーのみでも30人規模の大規模プロジェクトにおいて、Javaを用いた詳細設計、実装、テスト、障害対応を2年間一貫して担当しました。
+                </p>
+                <p>
+                    開発現場における「仕様の認識齟齬」や「既存踏襲という要件の盲点」に起因する手戻りに対し強い課題感を持ち、<strong>要件定義チームとの「QAによる自発的な仕様調整」や、コードの影響範囲分析を主体的に推進</strong>。
+                </p>
+                <p>
+                    また、<strong>生成AIツールを「壁打ち相手」として開発プロセスにいち早く取り入れ</strong>、実装スピードと品質の劇的な向上を実現しました。さらにJISA主催技術コンテストでは、未経験から短期間でAWSを用いたクラウド環境構築を完遂するなど、未知の技術領域に対して臆せず高速で自走するスキルを有しています。高専時代からの強固なプログラミング基礎力（C言語等）とバックエンド・API開発経験を強力なアドバンテージとして、ユーザー価値に徹底的に寄り添う高品質なフロントエンド開発を志向しています。
+                </p>
+            </div>
+        </section>
+
+        <!-- 得意な分野・テクニカルスキル -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-6 w-1.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-xl font-bold text-slate-800 tracking-wide">得意な分野・テクニカルスキル</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- 得意とする専門領域（7カラム） -->
+                <div class="md:col-span-7 bg-slate-50 p-6 rounded-2xl border border-slate-100 space-y-4">
+                    <h3 class="font-bold text-xs text-blue-600 tracking-widest uppercase">得意とする専門領域</h3>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-blue-600 font-bold">✔</span>
+                            <span><strong>バックエンド・API連携の考慮が可能なフロントエンド設計</strong><br><span class="text-xs text-slate-500">Java・SQLの深い知見を活かした、シームレスなデータ連携設計</span></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-blue-600 font-bold">✔</span>
+                            <span><strong>手戻りを防ぐビジネス志向の仕様設計・QA推進</strong><br><span class="text-xs text-slate-500">UI/UX要件とシステム内部ロジックのギャップを詳細設計段階で解決する折衝力</span></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-blue-600 font-bold">✔</span>
+                            <span><strong>生成AI（LLM）の実務適用による高効率開発</strong><br><span class="text-xs text-slate-500">仕様壁打ち、リファクタリング、エラー解決でのプロンプト構築力</span></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-blue-600 font-bold">✔</span>
+                            <span><strong>金融決済トランザクションレベルの厳格な品質検証能力</strong><br><span class="text-xs text-slate-500">境界条件を全網羅した緻密なテスト設計によるバグの未然防止</span></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- スキル & 資格（5カラム） -->
+                <div class="md:col-span-5 bg-slate-50 p-6 rounded-2xl border border-slate-100 space-y-4">
+                    <h3 class="font-bold text-xs text-blue-600 tracking-widest uppercase">技術スタック &amp; 資格</h3>
+                    <div class="space-y-3 text-xs sm:text-sm text-slate-600">
+                        <div>
+                            <span class="font-bold text-slate-800 block mb-0.5">言語 / 技術</span>
+                            <div class="flex flex-wrap gap-1.5 mt-1" id="skillTags">
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">Java (2年)</span>
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">SQLデータ検証 (2年)</span>
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">JavaScript (半年)</span>
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">HTML (学生1年)</span>
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">C言語 (学生5年)</span>
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">AWS (コンテスト実装)</span>
+                                <span class="bg-white border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium text-slate-700">PHP (学生1年)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-800 block mb-0.5">開発手法 / 生産性ツール</span>
+                            <p class="text-slate-500 text-xs">TortoiseSVN / 呼び出し元コード分析による広域影響調査 / 生成AIによる構造設計・リファクタリング壁打ち</p>
+                        </div>
+                        <div>
+                            <span class="font-bold text-slate-800 block mb-0.5">国家資格</span>
+                            <p class="text-slate-700 text-xs font-semibold">第二種情報処理技術者（基本情報技術者相当）</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- システムエンジニアとして発揮できる強み -->
+        <section class="space-y-6 page-break">
+            <div class="flex items-center gap-3">
+                <div class="h-6 w-1.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-xl font-bold text-slate-800 tracking-wide">フロントエンドエンジニアとして発揮できる強み</h2>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+                <!-- 強み 1 -->
+                <div class="flex gap-4 p-5 rounded-xl border border-slate-100 hover:bg-slate-50/50 transition">
+                    <div class="flex-shrink-0 flex items-center justify-center bg-blue-600 text-white font-extrabold w-8 h-8 rounded-lg text-sm">1</div>
+                    <div class="space-y-1">
+                        <h3 class="text-base font-bold text-slate-800">API連携・データ連携に強い「システム目線」のフロント開発</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            単に見た目のUIを構築するだけでなく、バックエンド（Java、データベース、外部API連携など）の処理ロジックまで深く理解した上で開発にアプローチします。フロントとサーバーサイド間のAPIパラメータ調整やデータ構造設計、セキュリティ面（ログインや決済トランザクション保護）への配慮を初期設計段階で織り込めるため、手戻りの極めて少ない開発が可能です。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 強み 2 -->
+                <div class="flex gap-4 p-5 rounded-xl border border-slate-100 hover:bg-slate-50/50 transition">
+                    <div class="flex-shrink-0 flex items-center justify-center bg-blue-600 text-white font-extrabold w-8 h-8 rounded-lg text-sm">2</div>
+                    <div class="space-y-1">
+                        <h3 class="text-base font-bold text-slate-800">金融インフラ水準で磨き上げた「不確実性を潰す」品質設計</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            ネットバンキングのログイン機能や振込振替機能といった、「一切の障害や不整合が許されない」ミッションクリティカルな環境で2年間品質管理を徹底してきました。
+                            コードの影響範囲を完全特定する呼び出し元検索のやり方や、例外パターンや境界値テストへの徹底的な配慮など、UI上の些細なバグさえも排除し、信頼されるモダンなアプリケーション動作を実現します。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 強み 3 -->
+                <div class="flex gap-4 p-5 rounded-xl border border-slate-100 hover:bg-slate-50/50 transition">
+                    <div class="flex-shrink-0 flex items-center justify-center bg-blue-600 text-white font-extrabold w-8 h-8 rounded-lg text-sm">3</div>
+                    <div class="space-y-1">
+                        <h3 class="text-base font-bold text-slate-800">生成AIを駆使した新技術（React等のモダンフレームワーク）の高速キャッチアップ</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            生成AIを開発プロセスの「伴走者」として定着させ、実装効率化だけでなくエラー解析や構造設計の多角的レビューに活用するスタイルを確立しています。JISA技術コンテストにおいて未経験から短期間でAWSクラウド構築を完遂したように、モダンなJavaScriptフレームワークや最先端ツールに対しても、生成AIを掛け合わせた学習ループを回すことで、圧倒的スピードで習得・実装する自走力を有しています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 職務経歴・実績の詳細 -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-6 w-1.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-xl font-bold text-slate-800 tracking-wide">職務経歴・実績の詳細</h2>
+            </div>
+
+            <div class="border border-slate-100 rounded-2xl p-6 sm:p-8 bg-slate-50 space-y-6">
+                <!-- 基本情報 -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-slate-200 pb-4">
+                    <div>
+                        <h3 class="text-lg font-black text-slate-800">株式会社NTTデータフロンティア</h3>
+                        <p class="text-xs text-slate-500 font-medium mt-1">在籍期間: <span>2024年4月 〜 2026年5月</span> ｜ 雇用形態: <span>正社員</span> ｜ 職種: <span>システムエンジニア</span></p>
+                    </div>
+                    <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">実務実績</span>
+                </div>
+
+                <!-- プロジェクト情報 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-y-4 gap-x-6 text-sm">
+                    <div class="md:col-span-3 font-bold text-slate-700">プロジェクト名</div>
+                    <div class="md:col-span-9 text-slate-600 font-medium">個人向けインターネットバンキングサービス共同開発</div>
+
+                    <div class="md:col-span-3 font-bold text-slate-700">チーム役割 / 規模</div>
+                    <div class="md:col-span-9 text-slate-600 font-medium">メンバー / 全体規模：21〜50人規模 （プロパー社員だけで30人規模の大規模体制）</div>
+
+                    <div class="md:col-span-3 font-bold text-slate-700">担当工程</div>
+                    <div class="md:col-span-9 text-slate-600 font-medium">詳細設計、コーディング（Java）、単体・結合テスト、故障・障害対応</div>
+
+                    <div class="md:col-span-3 font-bold text-slate-700">担当領域・機能</div>
+                    <div class="md:col-span-9 text-slate-600 font-medium">ログイン認証セキュリティロジック、振込・振替の確実な金融取引トランザクション、API連携外部基盤</div>
+                </div>
+
+                <!-- アプローチ成果 -->
+                <div class="border-t border-slate-200 pt-5 mt-4 space-y-4">
+                    <h4 class="font-extrabold text-sm text-slate-800">【主なアプローチと創出した成果】</h4>
+                    
+                    <div class="space-y-4 text-xs sm:text-sm">
+                        <div class="flex gap-2 items-start">
+                            <span class="text-blue-600">■</span>
+                            <p class="text-slate-600 leading-relaxed">
+                                <strong>仕様調整による手戻りの根絶:</strong><br>
+                                「既存システムを踏襲する」という前提に潜む、データ構造の矛盾や例外処理条件の欠落を詳細設計段階で徹底抽出。画面側の入力要件とDB側の保持要件のズレを未然に洗い出し、要件定義チームへ具体的なQAを通じて整合を促し、テスト段階における大型の手戻りを事前に排除しました。
+                            </p>
+                        </div>
+                        <div class="flex gap-2 items-start">
+                            <span class="text-blue-600">■</span>
+                            <p class="text-slate-600 leading-relaxed">
+                                <strong>ミッションクリティカル品質の維持:</strong><br>
+                                呼出元クラスからの徹底的な影響分析を実施。SQLを駆使して境界値における振替データ整合性を極限まで検証。開発・テストでの不具合を未然に防止し、<strong>自身の設計・コーディング領域におけるリリース後障害ゼロ</strong>を達成しました。
+                            </p>
+                        </div>
+                        <div class="flex gap-2 items-start">
+                            <span class="text-blue-600">■</span>
+                            <p class="text-slate-600 leading-relaxed">
+                                <strong>生成AIを利用したプロセス最適化:</strong><br>
+                                実装のリファクタリング検証やエラーハンドリング手法を生成AIと「超高速で壁打ち」し、定常業務を最適化。従来の同等案件と比較して大幅な開発リードタイム短縮を実現しました。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 社外活動・挑戦実績 -->
+        <section class="space-y-6 page-break">
+            <div class="flex items-center gap-3">
+                <div class="h-6 w-1.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-xl font-bold text-slate-800 tracking-wide">社外活動・挑戦実績</h2>
+            </div>
+
+            <div class="border border-slate-100 rounded-2xl p-6 sm:p-8 bg-slate-50 space-y-4">
+                <div class="flex justify-between items-start border-b border-slate-200 pb-3">
+                    <div>
+                        <h3 class="text-base font-bold text-slate-800">JISA（情報サービス産業協会）技術コンテストへの参加と挑戦</h3>
+                        <p class="text-xs text-slate-400 mt-1">活動時期: <span>2025年</span></p>
+                    </div>
+                </div>
+                
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    実務で経験するJavaや従来型開発の手法にとどまらず、モダンなクラウドネイティブ開発スキルを習得してキャリアの幅を広げるため、代表メンバーとしてコンテストにエントリーしました。
+                </p>
+
+                <div class="bg-white p-5 rounded-xl border border-slate-200/80 space-y-3 text-xs sm:text-sm">
+                    <p class="font-extrabold text-slate-800 flex items-center gap-1.5">
+                        <span>🚀</span> 【技術的挑戦と完遂へのアプローチ】
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        当時はAWSを用いたクラウド構築が完全未経験の状態でした。しかし、実務を通じて身につけていた「生成AIを活用した技術情報の要約とエラー解析手法」を適用。公式ドキュメントやアーキテクチャのベストプラクティスをAIを用いて効率的に咀嚼し、トラブルシューティングを行いました。
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        その結果、限られたスケジュール枠内で<strong>「未経験からのAWSクラウド部分構築」を完遂</strong>。新しいアプローチを貪欲に吸収し、短期間で高いアウトプットに落とし込むことができる高いコミットメント力と適応スピードを客観的に証明しました。この学習力はフロントエンド最新フレームワーク（Next.js等）を迅速にキャッチアップし実用化する能力に直結しています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 今後の展望と志望動機 -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-6 w-1.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-xl font-bold text-slate-800 tracking-wide">今後の展望と志望動機</h2>
+            </div>
+            
+            <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-100 text-sm sm:text-base text-slate-600 leading-relaxed space-y-4">
+                <p>
+                    これまでは、高専時代から5年間磨いた開発の基礎力（C言語等）に加え、実務におけるインターネットバンキング開発を通じて、システムの下流〜中流工程での手堅い品質担保、バックエンドAPI設計やSQLによる整合性担保、誠実な仕様調整プロセスを培ってきました。
+                </p>
+                <p>
+                    この強みを足がかりに、今後は、ユーザーとシステムの最も重要な接点であり、UI/UXの設計がプロダクトの価値を最大化する鍵となる<strong>フロントエンドエンジニア</strong>としての専門性を強固に築き上げたいと考え、転向を決意いたしました。バックエンド側の仕組み（データベース構造やAPI設計思想）が理解できているからこそ、効率的で通信負荷が少なく、かつ堅牢な設計を先回りして構築できるフロントエンド開発者になれると確信しています。
+                </p>
+                <p>
+                    <strong>株式会社リアライズテクノロジーズ様</strong>の、徹底して高品質な開発アプローチと最新技術を取り入れる柔軟性、精度高い実装で開発の全工程に伴走する姿勢に強く共感しております。
+                    実務で徹底してきた「不具合ゼロを追求する金融品質の規律」と、自発的に仕様をより良い方向へ整える「折衝・QA推進力」、そしてAIを活用したAWS構築に代表される「未知の技術への高速自走力」をもって、貴社のプロダクトにおけるフロントエンド領域の最適化と高品質な体験の創出に直接貢献したいと考えております。
+                </p>
+            </div>
+        </section>
+
+        <!-- フッター -->
+        <footer class="border-t border-slate-100 pt-6 text-center text-xs text-slate-400">
+            <p>© 2026 Ren Nakaoka. Portfolio Prepared for Frontend Engineering Roles.</p>
+        </footer>
+
+    </article>
+
+    <!-- JavaScript for Interactive Controls and Dynamic Save -->
+    
+
+</body></html>
